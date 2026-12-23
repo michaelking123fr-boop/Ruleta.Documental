@@ -1,0 +1,6 @@
+{
+  "name": "Ruleta Archivo de Misterios",
+  "description": "Generador de video corto de ruleta con estética de archivo antiguo en blanco y negro, audio sintetizado y exportación sincronizada.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

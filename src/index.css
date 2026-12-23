@@ -1,0 +1,83 @@
+@import "tailwindcss";
+
+@theme {
+  --color-archive-black: #0C0C0C;
+  --color-archive-dark: #2A2A2A;
+  --color-archive-mid: #6E6E6E;
+  --color-archive-light: #B8B8B8;
+  --color-archive-white: #EDEDE8;
+  --font-display: "Oswald", Impact, "Arial Narrow", sans-serif;
+  --font-typewriter: "Special Elite", "Courier New", Courier, monospace;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+    background-color: #0C0C0C;
+    color: #EDEDE8;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* Custom monochrome scrollbars */
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: #0C0C0C;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: #2A2A2A;
+    border-radius: 3px;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: #6E6E6E;
+  }
+}
+
+/* Monochrome range input styling */
+input[type="range"].archive-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 2px;
+  background: #2A2A2A;
+  outline: none;
+  cursor: pointer;
+}
+
+input[type="range"].archive-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: #EDEDE8;
+  border: 2px solid #0C0C0C;
+  cursor: pointer;
+  transition: transform 150ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+input[type="range"].archive-slider::-webkit-slider-thumb:hover {
+  transform: scale(1.15);
+}
+
+input[type="range"].archive-slider::-moz-range-thumb {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: #EDEDE8;
+  border: 2px solid #0C0C0C;
+  cursor: pointer;
+}
+
+input[type="range"].archive-slider:focus-visible {
+  outline: 1px solid #EDEDE8;
+  outline-offset: 4px;
+}
